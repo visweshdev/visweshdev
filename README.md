@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./spa-telemetry.svg#still">
-    <img src="./spa-telemetry.svg" width="100%" alt="Viswesh Kesarla. A racing schematic and elevation trace show the climb from Eau Rouge to Raidillon at Spa-Francorchamps.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./suzuka-telemetry.svg#still">
+    <img src="./suzuka-telemetry.svg" width="100%" alt="Viswesh Kesarla. Two cars lap the figure-eight at Suzuka Circuit, with an elevation trace.">
   </picture>
 </p>
 
