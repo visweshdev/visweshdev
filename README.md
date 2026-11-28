@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./suzuka-lap.svg#still">
-    <img src="./suzuka-lap.svg" width="100%" alt="Viswesh Kesarla. Two cars lap the figure-eight at Suzuka Circuit.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./suzuka-f1.svg#still">
+    <img src="./suzuka-f1.svg" width="100%" alt="Viswesh Kesarla. Two Formula 1 cars lap the figure-eight at Suzuka Circuit.">
   </picture>
 </p>
 
