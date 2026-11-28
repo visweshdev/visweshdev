@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./masthead.svg" width="100%" alt="Hi, I’m Viswesh. Race cars rounding a bend at Spa-Francorchamps at dusk.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./spa-telemetry.svg#still">
+    <img src="./spa-telemetry.svg" width="100%" alt="Viswesh Kesarla. A racing schematic and elevation trace show the climb from Eau Rouge to Raidillon at Spa-Francorchamps.">
+  </picture>
 </p>
 
 ## A little about me

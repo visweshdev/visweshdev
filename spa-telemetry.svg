@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 1120 460" width="1120" height="460" role="img" aria-labelledby="title description">
+  <title id="title">Viswesh Kesarla</title>
+  <desc id="description">An animated motorsport schematic of cars climbing from Eau Rouge to Raidillon at Spa-Francorchamps, with an elevation trace.</desc>
+  <style>
+    svg {
+      --panel: #131923;
+      --panel-edge: #343f50;
+      --ink: #f2f3f6;
+      --muted: #b1bdce;
+      --grid: #405065;
+      --deck: #172231;
+      --deck-edge: #6b8098;
+      --asphalt: #252e3b;
+      --track-edge: #8b9aae;
+      --amber: #ffce78;
+      --rose: #ff766c;
+      --beam: #ffdd97;
+      --glow: #27344a;
+      --shadow: #080c13;
+    }
+    @media (prefers-color-scheme: light) {
+      svg {
+        --panel: #f5f7fb;
+        --panel-edge: #c9d2df;
+        --ink: #202b3c;
+        --muted: #465a72;
+        --grid: #9bb0c7;
+        --deck: #e2e9f3;
+        --deck-edge: #667f9e;
+        --asphalt: #37455a;
+        --track-edge: #637892;
+        --amber: #914600;
+        --rose: #ab403a;
+        --glow: #d8e3f1;
+        --shadow: #839ab5;
+      }
+    }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .label { font-size: 15px; font-weight: 600; letter-spacing: 1.2px; }
+    .detail { font-size: 13px; letter-spacing: .7px; }
+    .track { stroke-linecap: round; stroke-linejoin: round; }
+    .car { offset-path: url(#racing-line); offset-anchor: 0 0; offset-rotate: auto; }
+    .lead { offset-distance: 57%; }
+    .chase { offset-distance: 29%; }
+    .trace-live { stroke-dasharray: 38 962; stroke-dashoffset: -510; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .upper-deck { animation: settle 1.3s cubic-bezier(.2,.75,.25,1) both; }
+      svg:not(:target) .callouts { animation: reveal .9s ease-out .55s both; }
+      svg:not(:target) .car { animation: climb 10s linear infinite; }
+      svg:not(:target) .lead { animation-delay: -5.6s; }
+      svg:not(:target) .chase { animation-delay: -3.1s; }
+      svg:not(:target) .trace-live { animation: sweep 5s linear infinite; }
+    }
+    @keyframes settle {
+      from { transform: translateY(19px); opacity: .35; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes reveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes climb {
+      0% { offset-distance: 0%; opacity: 0; }
+      7% { opacity: 1; }
+      35% { offset-distance: 37%; }
+      59% { offset-distance: 55%; }
+      91% { opacity: 1; }
+      100% { offset-distance: 100%; opacity: 0; }
+    }
+    @keyframes sweep {
+      from { stroke-dashoffset: 38; }
+      to { stroke-dashoffset: -1000; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="panel-glow" cx="74%" cy="44%" r="58%">
+      <stop stop-color="var(--glow)" stop-opacity=".82"/>
+      <stop offset="1" stop-color="var(--panel)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="headlight" x1="0" x2="1">
+      <stop stop-color="var(--beam)" stop-opacity=".75"/>
+      <stop offset="1" stop-color="var(--beam)" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="elevation-fill" x2="0" y2="1">
+      <stop stop-color="var(--amber)" stop-opacity=".16"/>
+      <stop offset="1" stop-color="var(--amber)" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="projected-grid" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="matrix(.94 .42 -1 .49 0 0)">
+      <path d="M24 0H0V24" fill="none" stroke="var(--grid)" stroke-width="1.2"/>
+    </pattern>
+    <path id="deck-outline" d="M478 246 735 111 1082 243 825 385Z"/>
+    <path id="racing-line" d="M1030 256 C966 271 853 292 766 282 C714 276 669 259 664 237 C660 215 712 202 765 199 C809 196 856 178 848 158 C841 140 808 130 780 120 C753 111 729 99 709 85"/>
+    <path id="elevation" pathLength="1000" d="M51 374 C79 376 104 388 128 388 C153 388 168 367 182 361 C203 352 218 351 234 343 C257 332 274 331 295 327 C317 323 333 322 354 320 C376 318 390 318 411 315"/>
+    <g id="car-body">
+      <path d="M7-2 47-9V9L7 2Z" fill="url(#headlight)"/>
+      <path d="M-9-4H5L10-2V2L5 4H-9Q-12 0-9-4Z" fill="currentColor" stroke="#111824" stroke-width="1"/>
+      <path d="M-4-2.7H1L4-1.5V1.5L1 2.7H-4Z" fill="#283141"/>
+      <path d="M-8-4.7V4.7" stroke="#111824" stroke-width="1.6"/>
+      <path d="M7-2V-1M7 2V1" stroke="#fff6d7" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect x=".5" y=".5" width="1119" height="459" rx="19" fill="var(--panel)" stroke="var(--panel-edge)"/>
+  <rect x="1" y="1" width="1118" height="458" rx="18.5" fill="url(#panel-glow)"/>
+
+  <g class="mono">
+    <path d="M52 66h22" stroke="var(--amber)" stroke-width="2"/>
+    <text x="86" y="71" class="label" fill="var(--amber)">HI, I’M</text>
+  </g>
+  <g class="sans" fill="var(--ink)" font-size="83" letter-spacing="-4.6">
+    <text x="47" y="155" font-weight="760">Viswesh</text>
+    <text x="48" y="229" font-weight="430">Kesarla</text>
+    <text x="52" y="270" font-size="20" letter-spacing="0" fill="var(--muted)">Computer science student</text>
+  </g>
+
+  <g>
+    <path d="M51 303H411M51 408H411M51 335H411M51 359H411M51 383H411M51 335V408M111 335V408M171 335V408M231 335V408M291 335V408M351 335V408M411 335V408" fill="none" stroke="var(--grid)" stroke-width="1" opacity=".65"/>
+    <path d="M51 374 C79 376 104 388 128 388 C153 388 168 367 182 361 C203 352 218 351 234 343 C257 332 274 331 295 327 C317 323 333 322 354 320 C376 318 390 318 411 315 V408H51Z" fill="url(#elevation-fill)"/>
+    <use href="#elevation" fill="none" stroke="var(--amber)" stroke-width="1.6" opacity=".74"/>
+    <use href="#elevation" class="trace-live" fill="none" stroke="var(--amber)" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="128" cy="388" r="3.2" fill="var(--panel)" stroke="var(--amber)" stroke-width="1.5"/>
+    <circle cx="411" cy="315" r="3.2" fill="var(--panel)" stroke="var(--amber)" stroke-width="1.5"/>
+    <text x="51" y="324" class="mono detail" fill="var(--muted)">ELEVATION TRACE</text>
+  </g>
+
+  <g>
+    <path d="M478 246v39m604-42v39m-257 103v39m-90-313v39" fill="none" stroke="var(--deck-edge)" stroke-dasharray="2 4"/>
+    <use href="#deck-outline" transform="translate(0 39)" fill="none" stroke="var(--deck-edge)" opacity=".62"/>
+    <use href="#deck-outline" transform="translate(0 25)" fill="url(#projected-grid)" stroke="var(--deck-edge)" opacity=".72"/>
+    <path d="M478 271 825 410 1082 268M825 410v14" fill="none" stroke="var(--deck-edge)" opacity=".72"/>
+  </g>
+
+  <g class="upper-deck">
+    <use href="#deck-outline" fill="var(--deck)" stroke="var(--deck-edge)" stroke-width="1.4"/>
+    <use href="#deck-outline" fill="url(#projected-grid)" opacity=".64"/>
+    <path d="M478 246v8l347 139 257-142v-8M825 385v8" fill="none" stroke="var(--deck-edge)" stroke-width="1.1"/>
+
+    <g fill="none" stroke="var(--deck-edge)" stroke-width="1" opacity=".55">
+      <path d="M511 244c91-37 156-38 232-9s135 27 231-21M538 258c96-39 144-29 205-5s142 33 270-22M574 273c89-29 123-23 179-.5s150 30 289-29M610 287c72-21 104-11 153 8s152 29 235-5M651 304c66-14 94 4 121 14s97 24 169-1M696 322c49-7 68 24 173 21M739 339c24 2 62 21 107 19"/>
+      <path d="M525 231l12 5m-6-11v12m462-29 12 5m-6-11v12m-218 133 12 5m-6-11v12m-218-91 12 5m-6-11v12"/>
+    </g>
+
+    <g class="track" fill="none">
+      <use href="#racing-line" transform="translate(0 21)" stroke="var(--shadow)" stroke-width="34" opacity=".43"/>
+      <path d="M713 95v19m62 14v21m63 11v20m-53 24v19m-80-12v19m-33 10v19m64 18v19m115-12v19m150-40v19" stroke="var(--deck-edge)" stroke-width="1.2" stroke-dasharray="2 4"/>
+      <use href="#racing-line" stroke="var(--track-edge)" stroke-width="32"/>
+      <use href="#racing-line" stroke="#d29b53" stroke-width="29"/>
+      <use href="#racing-line" stroke="#ad514a" stroke-width="29" stroke-dasharray="4 5" stroke-linecap="butt"/>
+      <use href="#racing-line" stroke="var(--asphalt)" stroke-width="23"/>
+      <use href="#racing-line" stroke="#d3dce9" stroke-width=".9" stroke-dasharray="3 7" opacity=".57"/>
+    </g>
+
+    <g class="car lead" color="#f8c66b"><use href="#car-body"/></g>
+    <g class="car chase" color="#ff786d"><use href="#car-body"/></g>
+  </g>
+
+  <g class="mono callouts">
+    <text x="1067" y="68" text-anchor="end" class="label" fill="var(--ink)">SPA-FRANCORCHAMPS</text>
+    <path d="M832 79h235" stroke="var(--grid)"/>
+    <g fill="none" stroke="var(--amber)" stroke-width="1.2">
+      <path d="M788 110l29-16h77"/>
+      <circle cx="788" cy="110" r="2.8" fill="var(--panel)"/>
+      <path d="M663 218l-19-29h-65"/>
+      <circle cx="663" cy="218" r="2.8" fill="var(--panel)"/>
+    </g>
+    <text x="901" y="99" class="detail" fill="var(--amber)">RAIDILLON</text>
+    <text x="575" y="180" class="detail" fill="var(--amber)">EAU ROUGE</text>
+  </g>
+</svg>
