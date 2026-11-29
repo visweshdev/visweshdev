@@ -11,7 +11,7 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ## Contributions
 
-- Contributed a startup health-check fix and regression tests to <a href="https://github.com/xorbitsai/inference/pull/6220"><img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="18" height="18" alt=""> Xinference (PR #6220)</a>.
+- Contributed a startup health-check fix and regression tests to&ensp;<a href="https://github.com/xorbitsai/inference/pull/6220"><img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference (PR #6220)</a>.
 
 ## Away from the keyboard
 
