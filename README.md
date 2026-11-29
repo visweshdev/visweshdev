@@ -9,6 +9,10 @@
 
 I’m a computer science student at Woxsen University in Hyderabad, India. I’m learning how AI systems look things up and how to check whether their answers are any good.
 
+## Contributions
+
+- Contributed a startup health-check fix and regression tests to [Xinference (PR #6220)](https://github.com/xorbitsai/inference/pull/6220).
+
 ## Away from the keyboard
 
 I watch Formula 1 from home and take photos around campus and on trips. My camera roll is mostly skies, and I drink enough coffee for it to count as a hobby.
