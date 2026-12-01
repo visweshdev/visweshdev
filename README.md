@@ -11,6 +11,10 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ## Contributions
 
+### OpenCV
+
+- Added Python examples to the random drawing tutorial and let readers switch between the Python and C++ samples ([PR #31222](https://github.com/opencv/opencv/pull/31222)).
+
 ### <img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference
 
 - Fixed worker rollback so a failed model launch cleans up rank pools that already started, with regression tests ([PR #6241](https://github.com/xorbitsai/inference/pull/6241)).
