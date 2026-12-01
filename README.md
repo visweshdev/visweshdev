@@ -11,7 +11,7 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ## Contributions
 
-### OpenCV
+### <img src="https://raw.githubusercontent.com/wiki/opencv/opencv/logo/OpenCV_logo_no_text.png" width="16" height="16" align="absmiddle" alt="">&ensp;OpenCV
 
 - Added Python examples to the random drawing tutorial and let readers switch between the Python and C++ samples ([PR #31222](https://github.com/opencv/opencv/pull/31222)).
 
