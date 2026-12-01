@@ -16,10 +16,6 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 - Fixed worker rollback so a failed model launch cleans up rank pools that already started, with regression tests ([PR #6241](https://github.com/xorbitsai/inference/pull/6241)).
 - Made the first cluster health check run immediately at startup and added regression tests for the retry behavior ([PR #6220](https://github.com/xorbitsai/inference/pull/6220)).
 
-### NeuroLog
-
-- Added a benchmark using labeled log scenarios and CI checks that enforce minimum detector scores ([PR #7](https://github.com/shahrukh-210906/neurolog/pull/7)).
-
 ## Away from the keyboard
 
 I watch Formula 1 from home and take photos around campus and on trips. My camera roll is mostly skies, and I drink enough coffee for it to count as a hobby.
