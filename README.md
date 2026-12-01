@@ -11,7 +11,14 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ## Contributions
 
-- Contributed a startup health-check fix and regression tests to&ensp;<a href="https://github.com/xorbitsai/inference/pull/6220"><img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference (PR #6220)</a>.
+### <img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference
+
+- Fixed worker rollback so a failed model launch cleans up rank pools that already started, with regression tests ([PR #6241](https://github.com/xorbitsai/inference/pull/6241)).
+- Made the first cluster health check run immediately at startup and added regression tests for the retry behavior ([PR #6220](https://github.com/xorbitsai/inference/pull/6220)).
+
+### NeuroLog
+
+- Added a benchmark using labeled log scenarios and CI checks that enforce minimum detector scores ([PR #7](https://github.com/shahrukh-210906/neurolog/pull/7)).
 
 ## Away from the keyboard
 
