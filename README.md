@@ -17,6 +17,7 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ### <img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference
 
+- Fixed ARM64 CUDA image builds with Python 3.12 from Ubuntu ([PR #6240](https://github.com/xorbitsai/inference/pull/6240)).
 - Let the worker register while the supervisor loads ([PR #6242](https://github.com/xorbitsai/inference/pull/6242)).
 - Fixed rank pool cleanup after failed model launches ([PR #6241](https://github.com/xorbitsai/inference/pull/6241)).
 - Made the first startup health check run immediately ([PR #6220](https://github.com/xorbitsai/inference/pull/6220)).
