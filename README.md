@@ -11,15 +11,7 @@ I’m a computer science student at Woxsen University in Hyderabad, India. I’m
 
 ## Contributions
 
-### <img src="https://raw.githubusercontent.com/wiki/opencv/opencv/logo/OpenCV_logo_no_text.png" width="16" height="16" align="absmiddle" alt="">&ensp;OpenCV
-
-- [PR #31471](https://github.com/opencv/opencv/pull/31471)
-- [PR #31288](https://github.com/opencv/opencv/pull/31288)
-- [PR #31222](https://github.com/opencv/opencv/pull/31222)
-
-### <img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Xinference
-
-- [PR #6220](https://github.com/xorbitsai/inference/pull/6220)
+<img src="https://raw.githubusercontent.com/wiki/opencv/opencv/logo/OpenCV_logo_no_text.png" width="16" height="16" align="absmiddle" alt="">&ensp;**OpenCV** ([PR #31471](https://github.com/opencv/opencv/pull/31471), [PR #31288](https://github.com/opencv/opencv/pull/31288), [PR #31222](https://github.com/opencv/opencv/pull/31222))&ensp;&middot;&ensp;<img src="https://raw.githubusercontent.com/xorbitsai/inference/0f9eaf29e64f733489b5e3fbfe8af96d9d816062/doc/source/_static/xinference-favicon.png" width="16" height="16" align="absmiddle" alt="">&ensp;**Xinference** ([PR #6220](https://github.com/xorbitsai/inference/pull/6220))
 
 ## Away from the keyboard
 
