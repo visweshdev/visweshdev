@@ -23,6 +23,7 @@ I watch Formula 1 from home and take photos around campus and on trips. My camer
 
 <p align="center">
   <a href="https://www.linkedin.com/in/visweshkesarla"><img src="./contact-linkedin.svg" width="240" alt="LinkedIn"></a>
-  <a href="https://visweshkesarla.vercel.app/"><img src="./contact-portfolio.svg" width="240" alt="Portfolio"></a>
+  <a href="https://visweshkesarla.vercel.app/"><img src="./contact-portfolio.svg" width="240" alt="Portfolio"></a><br>
+  <a href="https://www.reddit.com/user/visweshdev/"><img src="./contact-reddit.svg" width="240" alt="Reddit"></a>
   <a href="mailto:visweshkesarla@gmail.com"><img src="./contact-email.svg" width="240" alt="Say hello to me"></a>
 </p>
